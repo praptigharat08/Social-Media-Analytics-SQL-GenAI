@@ -2,6 +2,14 @@
 
 ![MySQL](https://img.shields.io/badge/Database-MySQL-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-Dashboard-yellow) ![Chart.js](https://img.shields.io/badge/Visualization-Chart.js-ff6384)
 
+## 🌐 Live Interactive Dashboard
+
+Explore the interactive Social Media Analytics Dashboard
+to visualize user engagement, influencer performance,
+hashtag trends and posting activity.
+
+[🚀 View Live Dashboard](https://praptigharat08.github.io/Social-Media-Analytics-SQL-GenAI/)
+
 **Portfolio by Prapti Rukesh Gharat**
 
 ## 📌 Project Overview
